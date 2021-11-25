@@ -1,0 +1,3 @@
+I created the very first patch to the income calculator! This patch addresses validation issues, and allows the user to quit the program when they are done with calculations. I added in a while loop to check to see if the user had entered in a number instead of a random string of characters. The program also has a definitive end. When the end of the program is reached the user will be prompted, to see if they would like to continue. 
+
+All of these fixes should have been in the initial release. My apologies for the inconvenience 
